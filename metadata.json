@@ -1,0 +1,6 @@
+{
+  "name": "Alarme & Despertador Ubuntu",
+  "description": "Sistema de alarme e despertador com notificações personalizadas no desktop, áudio customizado e gerador de scripts nativos para Linux Ubuntu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
